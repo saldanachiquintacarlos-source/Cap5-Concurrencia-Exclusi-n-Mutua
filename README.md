@@ -1,1 +1,1 @@
-# Cap5-Concurrencia-Exclusi-n-Mutua
+# Trabajo Grupal Automatización n2
